@@ -22,7 +22,7 @@ class Constants:
 
     BASE_URL = os.environ.get("AMAZON_BASE_URL")
     if not BASE_URL:
-        BASE_URL = "https://www.amazon.com"
+        BASE_URL = "https://www.amazon.de"
 
     ##########################################################################
     # URLs for AmazonSession

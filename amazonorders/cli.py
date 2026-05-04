@@ -69,7 +69,7 @@ def amazon_orders_cli(ctx: Context,
     to ensure its stability, but as Amazon provides no official API to use, this package may break at any time. Check
     for updates regularly to ensure you always have the latest stable release.
 
-    This package only officially supports the English, .com version of Amazon.
+    This package only officially supports the English, .de version of Amazon by default.
 
     Documentation can be found at https://amazon-orders.readthedocs.io.
     """
